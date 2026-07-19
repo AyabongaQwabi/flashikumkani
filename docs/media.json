@@ -1,0 +1,1951 @@
+{
+  "artist": {
+    "stage_name": "Flash Ikumkani",
+    "real_name": "Hlumile Mangoloti",
+    "born": "1998-03-25",
+    "bio": "South African rapper and songwriter known for his contribution to isiXhosa Hip Hop. Recognised for blending isiXhosa and English in a distinctive, authentic style reflecting his Eastern Cape roots while pushing a modern hip hop sound. His music is rooted in storytelling, identity, cultural pride, and lived experience.",
+    "origin": "Peelton, Eastern Cape, South Africa",
+    "genre": "isiXhosa Hip Hop / Xhosa trap",
+    "labels": [
+      "Mazik Firm (PTY) LTD (earlier releases)",
+      "The Chosen Ones / SNVL Music (2024–present)"
+    ],
+    "career_milestone": "'Mama' (feat. Emtee) surpassed 1 million Spotify streams (announced March 2026). Produced by Young2unn, video shot by Menace Edits.",
+    "release_strategy_note": "Flash does NOT use YouTube auto-generated releases. His channel is used for official music videos, performances and behind-the-scenes content, while audio releases are distributed to streaming platforms (Deezer/Spotify/Apple etc). Some 2026 songs (24, Ilanga, Proud Of Me) appear video-first on YouTube before/without wide DSP distribution.",
+    "platforms": {
+      "youtube": {
+        "handle": "@FlashIkumkani",
+        "channel_url": "https://www.youtube.com/@FlashIkumkani",
+        "videos_url": "https://www.youtube.com/@FlashIkumkani/videos",
+        "channel_id": "UCea82RgiH-QCeR4d6Fg0oDg",
+        "rss_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCea82RgiH-QCeR4d6Fg0oDg"
+      },
+      "deezer": {
+        "artist_id": 65453552,
+        "url": "https://www.deezer.com/artist/65453552",
+        "artist_image_xl": "https://cdn-images.dzcdn.net/images/artist/aa024aabddc285e58b64c54d7f647dfa/1000x1000-000000-80-0-0.jpg"
+      },
+      "audiomack": {
+        "urls": [
+          "https://audiomack.com/flashikumkani",
+          "https://audiomack.com/flash-ikumkani"
+        ]
+      },
+      "instagram": {
+        "handle": "@flashikumkani_tco"
+      }
+    },
+    "frequent_collaborators": [
+      "SKIIPS",
+      "Blue K",
+      "CNOJA",
+      "Captain-Cinga",
+      "Bangerman",
+      "Thalie MaMbooica",
+      "Veena",
+      "Snymaan",
+      "Emtee",
+      "043 Ghxst",
+      "Gxarha (Zange Kwabanje Remix, IHambidlani, IMITHANDAZO, Ubizo)"
+    ]
+  },
+  "catalogue_summary": {
+    "total_releases_on_deezer": 52,
+    "albums": 7,
+    "eps": 4,
+    "singles": 41,
+    "active_years": "2019–present",
+    "latest_audio_release": {
+      "title": "Phethwe Sithi (Remix)",
+      "date": "2026-06-19",
+      "type": "single"
+    },
+    "biggest_tracks_by_deezer_fans": {
+      "Ndiyabulela (feat. Emtee)": 74,
+      "Mhluzi": 81,
+      "IQhawe (Deluxe) album": 64,
+      "Mhluzi (Amaphinda) Remix": 64,
+      "Ubizo": 38
+    }
+  },
+  "albums_and_eps": [
+    {
+      "title": "Die Hard",
+      "type": "album",
+      "release_date": "2025-11-21",
+      "explicit": true,
+      "total_tracks": 15,
+      "total_duration_seconds": 2674,
+      "deezer_album_id": 850069992,
+      "deezer_url": "https://www.deezer.com/album/850069992",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/697aa28c0ef904812b1ae04e85459223/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/697aa28c0ef904812b1ae04e85459223/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/697aa28c0ef904812b1ae04e85459223/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/697aa28c0ef904812b1ae04e85459223/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "iLanga Liphumile",
+          "duration_seconds": 178,
+          "duration": "2:58",
+          "isrc": "QZYFZ2526753",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/3637315902"
+        },
+        {
+          "track_number": 2,
+          "title": "Zimile",
+          "duration_seconds": 134,
+          "duration": "2:14",
+          "isrc": "QZYFZ2526754",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/3637315912"
+        },
+        {
+          "track_number": 3,
+          "title": "iThemba",
+          "duration_seconds": 240,
+          "duration": "4:00",
+          "isrc": "QZYFZ2526755",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/3637315922"
+        },
+        {
+          "track_number": 4,
+          "title": "Hlasela",
+          "duration_seconds": 169,
+          "duration": "2:49",
+          "isrc": "QZYFZ2526756",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3637315932"
+        },
+        {
+          "track_number": 5,
+          "title": "Ewe Kaloku",
+          "duration_seconds": 154,
+          "duration": "2:34",
+          "isrc": "QZYFZ2526757",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3637315942"
+        },
+        {
+          "track_number": 6,
+          "title": "Nangomso",
+          "duration_seconds": 198,
+          "duration": "3:18",
+          "isrc": "QZWDW2594943",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3637315952"
+        },
+        {
+          "track_number": 7,
+          "title": "Uthando Lwam",
+          "duration_seconds": 155,
+          "duration": "2:35",
+          "isrc": "QZYFZ2526758",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3637315962"
+        },
+        {
+          "track_number": 8,
+          "title": "Eduze",
+          "duration_seconds": 216,
+          "duration": "3:36",
+          "isrc": "QZYFZ2526759",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3637315972"
+        },
+        {
+          "track_number": 9,
+          "title": "Xa Ndifika",
+          "duration_seconds": 154,
+          "duration": "2:34",
+          "isrc": "QZYFZ2526760",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/3637315982"
+        },
+        {
+          "track_number": 10,
+          "title": "Phethwe Sithi",
+          "duration_seconds": 136,
+          "duration": "2:16",
+          "isrc": "QZYFZ2516410",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/3637315992"
+        },
+        {
+          "track_number": 11,
+          "title": "Tyhini P",
+          "duration_seconds": 240,
+          "duration": "4:00",
+          "isrc": "QZWDW2432636",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/3637316002"
+        },
+        {
+          "track_number": 12,
+          "title": "Pushing P",
+          "duration_seconds": 186,
+          "duration": "3:06",
+          "isrc": "QZYFZ2526761",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3637316012"
+        },
+        {
+          "track_number": 13,
+          "title": "Usang'thanda Na?",
+          "duration_seconds": 177,
+          "duration": "2:57",
+          "isrc": "QZYFZ2454292",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/3637316022"
+        },
+        {
+          "track_number": 14,
+          "title": "iBakhulu",
+          "duration_seconds": 169,
+          "duration": "2:49",
+          "isrc": "QZYFZ2526762",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/3637316032"
+        },
+        {
+          "track_number": 15,
+          "title": "SHWII",
+          "duration_seconds": 168,
+          "duration": "2:48",
+          "isrc": "QZYFZ2526763",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3637316042"
+        }
+      ],
+      "notes": "Latest album. Music videos released so far from it: Utshintsho-era style visuals continue; 'Nangomso' video (Dec 2025) is the second visual from this project."
+    },
+    {
+      "title": "GOKU & VEGETA (Extended Version)",
+      "type": "album",
+      "release_date": "2025-03-21",
+      "explicit": true,
+      "total_tracks": 18,
+      "total_duration_seconds": 3576,
+      "deezer_album_id": 729802901,
+      "deezer_url": "https://www.deezer.com/album/729802901",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/e3b8cca527a293e94088f2690ab60d5f/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/e3b8cca527a293e94088f2690ab60d5f/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/e3b8cca527a293e94088f2690ab60d5f/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/e3b8cca527a293e94088f2690ab60d5f/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "SUPER SAIYAN",
+          "duration_seconds": 165,
+          "duration": "2:45",
+          "isrc": "QZN882551614",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206691"
+        },
+        {
+          "track_number": 2,
+          "title": "GOGETA",
+          "duration_seconds": 138,
+          "duration": "2:18",
+          "isrc": "QZN882551615",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206561"
+        },
+        {
+          "track_number": 3,
+          "title": "UNRELATED BROTHERS",
+          "duration_seconds": 151,
+          "duration": "2:31",
+          "isrc": "QZN882551616",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206601"
+        },
+        {
+          "track_number": 4,
+          "title": "IBUTHO",
+          "duration_seconds": 234,
+          "duration": "3:54",
+          "isrc": "QZN882551617",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206551"
+        },
+        {
+          "track_number": 5,
+          "title": "CUDDLEZ",
+          "duration_seconds": 234,
+          "duration": "3:54",
+          "isrc": "QZN882551618",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206531"
+        },
+        {
+          "track_number": 6,
+          "title": "BAD LIKE ME",
+          "duration_seconds": 208,
+          "duration": "3:28",
+          "isrc": "QZN882551619",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206641"
+        },
+        {
+          "track_number": 7,
+          "title": "KEEP IT A HUNNA",
+          "duration_seconds": 175,
+          "duration": "2:55",
+          "isrc": "QZN882551620",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206621"
+        },
+        {
+          "track_number": 8,
+          "title": "PARAMEDICS",
+          "duration_seconds": 216,
+          "duration": "3:36",
+          "isrc": "QZN882551621",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206661"
+        },
+        {
+          "track_number": 9,
+          "title": "BULMA & CHICHI (Interlude)",
+          "duration_seconds": 203,
+          "duration": "3:23",
+          "isrc": "QZN882551622",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206671"
+        },
+        {
+          "track_number": 10,
+          "title": "TRUE COLOURS",
+          "duration_seconds": 133,
+          "duration": "2:13",
+          "isrc": "QZN882551623",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206521"
+        },
+        {
+          "track_number": 11,
+          "title": "ELINYE NQANABA",
+          "duration_seconds": 206,
+          "duration": "3:26",
+          "isrc": "QZN882551624",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206571"
+        },
+        {
+          "track_number": 12,
+          "title": "SACRIFICES",
+          "duration_seconds": 185,
+          "duration": "3:05",
+          "isrc": "QZN882576779",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206681"
+        },
+        {
+          "track_number": 13,
+          "title": "FLY",
+          "duration_seconds": 249,
+          "duration": "4:09",
+          "isrc": "QZN882576775",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206581"
+        },
+        {
+          "track_number": 14,
+          "title": "HONEST",
+          "duration_seconds": 232,
+          "duration": "3:52",
+          "isrc": "QZWDW2483414",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206591"
+        },
+        {
+          "track_number": 15,
+          "title": "WAR",
+          "duration_seconds": 225,
+          "duration": "3:45",
+          "isrc": "QZWDW2483415",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206541"
+        },
+        {
+          "track_number": 16,
+          "title": "T A S W M",
+          "duration_seconds": 167,
+          "duration": "2:47",
+          "isrc": "QZN882576777",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206631"
+        },
+        {
+          "track_number": 17,
+          "title": "UMFUNDI WE GAME",
+          "duration_seconds": 172,
+          "duration": "2:52",
+          "isrc": "QZN882576776",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206611"
+        },
+        {
+          "track_number": 18,
+          "title": "ADDICTIONS & NIGHTMARES",
+          "duration_seconds": 283,
+          "duration": "4:43",
+          "isrc": "QZN882576778",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3285206651"
+        }
+      ],
+      "notes": "Joint project with SKIIPS. Extends the standard edition with SACRIFICES, FLY, HONEST, WAR, T A S W M, UMFUNDI WE GAME, ADDICTIONS & NIGHTMARES."
+    },
+    {
+      "title": "GOKU & VEGETA",
+      "type": "album",
+      "release_date": "2025-02-28",
+      "explicit": true,
+      "total_tracks": null,
+      "total_duration_seconds": null,
+      "deezer_album_id": 716279101,
+      "deezer_url": "https://www.deezer.com/album/716279101",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/7f7dcd451ae6b73304956548979617d5/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/7f7dcd451ae6b73304956548979617d5/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/7f7dcd451ae6b73304956548979617d5/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/7f7dcd451ae6b73304956548979617d5/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": null,
+      "notes": "Standard edition (joint with SKIIPS); its tracklist is contained within the Extended Version above."
+    },
+    {
+      "title": "Isibane Selali",
+      "type": "album",
+      "release_date": "2024-01-26",
+      "explicit": true,
+      "total_tracks": 12,
+      "total_duration_seconds": 2471,
+      "deezer_album_id": 517698912,
+      "deezer_url": "https://www.deezer.com/album/517698912",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/054b97c77bc121657a7872ae96e84b92/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/054b97c77bc121657a7872ae96e84b92/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/054b97c77bc121657a7872ae96e84b92/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/054b97c77bc121657a7872ae96e84b92/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "Intro (Original Mix)",
+          "duration_seconds": 72,
+          "duration": "1:12",
+          "isrc": "DEY472377916",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2562397312"
+        },
+        {
+          "track_number": 2,
+          "title": "Uhambo (Original Mix)",
+          "duration_seconds": 216,
+          "duration": "3:36",
+          "isrc": "DEY472377917",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397322"
+        },
+        {
+          "track_number": 3,
+          "title": "Ngisalindile (Original Mix)",
+          "duration_seconds": 255,
+          "duration": "4:15",
+          "isrc": "DEY472377918",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397332"
+        },
+        {
+          "track_number": 4,
+          "title": "Ubukho Bakho (Original Mix)",
+          "duration_seconds": 181,
+          "duration": "3:01",
+          "isrc": "DEY472377919",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397342"
+        },
+        {
+          "track_number": 5,
+          "title": "Xhosa Trap (Remix)",
+          "duration_seconds": 200,
+          "duration": "3:20",
+          "isrc": "DEY472377920",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397352"
+        },
+        {
+          "track_number": 6,
+          "title": "Khawuleza (Original Mix)",
+          "duration_seconds": 194,
+          "duration": "3:14",
+          "isrc": "DEY472377921",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397362"
+        },
+        {
+          "track_number": 7,
+          "title": "No Other (Original Mix)",
+          "duration_seconds": 225,
+          "duration": "3:45",
+          "isrc": "DEY472377922",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397372"
+        },
+        {
+          "track_number": 8,
+          "title": "Amaqaba (Original Mix)",
+          "duration_seconds": 228,
+          "duration": "3:48",
+          "isrc": "DEY472377923",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397382"
+        },
+        {
+          "track_number": 9,
+          "title": "Gazi Lam (Original Mix)",
+          "duration_seconds": 153,
+          "duration": "2:33",
+          "isrc": "DEY472377924",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397392"
+        },
+        {
+          "track_number": 10,
+          "title": "Ilwimi Lenkobe (Original Mix)",
+          "duration_seconds": 295,
+          "duration": "4:55",
+          "isrc": "DEY472377925",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397402"
+        },
+        {
+          "track_number": 11,
+          "title": "Kuyasetyenzwa (Original Mix)",
+          "duration_seconds": 215,
+          "duration": "3:35",
+          "isrc": "DEY472377926",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397412"
+        },
+        {
+          "track_number": 12,
+          "title": "Bendisoyika (Original Mix)",
+          "duration_seconds": 237,
+          "duration": "3:57",
+          "isrc": "DEY472377927",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2562397422"
+        }
+      ]
+    },
+    {
+      "title": "The Chosen Ones from The Trenches",
+      "type": "album",
+      "release_date": "2023-05-17",
+      "explicit": true,
+      "total_tracks": 11,
+      "total_duration_seconds": 2153,
+      "deezer_album_id": 418447247,
+      "deezer_url": "https://www.deezer.com/album/418447247",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/f234e68fe6f1380280c2627a8291ad25/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/f234e68fe6f1380280c2627a8291ad25/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/f234e68fe6f1380280c2627a8291ad25/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/f234e68fe6f1380280c2627a8291ad25/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "Spine 2 Spine (feat. SKIIPS)",
+          "duration_seconds": 149,
+          "duration": "2:29",
+          "isrc": "ZAZ6O2300007",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924507"
+        },
+        {
+          "track_number": 2,
+          "title": "Going far (feat. Bangerman & Teddy98baby)",
+          "duration_seconds": 159,
+          "duration": "2:39",
+          "isrc": "ZAZ6O2300008",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924517"
+        },
+        {
+          "track_number": 3,
+          "title": "Xhosa Trap (feat. CNOJA)",
+          "duration_seconds": 157,
+          "duration": "2:37",
+          "isrc": "ZAZ6O2300009",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924527"
+        },
+        {
+          "track_number": 4,
+          "title": "Qhamka",
+          "duration_seconds": 185,
+          "duration": "3:05",
+          "isrc": "ZAZ6O2300010",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924537"
+        },
+        {
+          "track_number": 5,
+          "title": "Toxic (feat. SKIIPS & CNOJA)",
+          "duration_seconds": 225,
+          "duration": "3:45",
+          "isrc": "ZAZ6O2300011",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924547"
+        },
+        {
+          "track_number": 6,
+          "title": "Story to Tell (feat. CNOJA & Captain-Cinga)",
+          "duration_seconds": 177,
+          "duration": "2:57",
+          "isrc": "ZAZ6O2300012",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924557"
+        },
+        {
+          "track_number": 7,
+          "title": "Emazweni (feat. Thalie MaMbooica, KayDiih & Captain-Cinga)",
+          "duration_seconds": 207,
+          "duration": "3:27",
+          "isrc": "ZAZ6O2300013",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924567"
+        },
+        {
+          "track_number": 8,
+          "title": "Mfihlakalo (feat. Captain-Cinga & CNOJA)",
+          "duration_seconds": 194,
+          "duration": "3:14",
+          "isrc": "ZAZ6O2300014",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924577"
+        },
+        {
+          "track_number": 9,
+          "title": "Andizuncama (feat. Benjii_sa)",
+          "duration_seconds": 200,
+          "duration": "3:20",
+          "isrc": "ZAZ6O2300015",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924587"
+        },
+        {
+          "track_number": 10,
+          "title": "See us Thru (feat. 043 ghxst & Blue K)",
+          "duration_seconds": 241,
+          "duration": "4:01",
+          "isrc": "ZAZ6O2300016",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924597"
+        },
+        {
+          "track_number": 11,
+          "title": "Phuma langa (feat. Mageba & CNOJA)",
+          "duration_seconds": 259,
+          "duration": "4:19",
+          "isrc": "ZAZ6O2300017",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2194924607"
+        }
+      ]
+    },
+    {
+      "title": "Utshintsho Deluxe",
+      "type": "album",
+      "release_date": "2022-12-16",
+      "explicit": true,
+      "total_tracks": 17,
+      "total_duration_seconds": 3637,
+      "deezer_album_id": 975130151,
+      "deezer_url": "https://www.deezer.com/album/975130151",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/4feeed5ecf7d7a8c7af0eede9410d951/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/4feeed5ecf7d7a8c7af0eede9410d951/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/4feeed5ecf7d7a8c7af0eede9410d951/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/4feeed5ecf7d7a8c7af0eede9410d951/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "Uthando (feat. GMasterMusiq, Pzho & Sage Impepho)",
+          "duration_seconds": 245,
+          "duration": "4:05",
+          "isrc": "ZB62R2200042",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956251"
+        },
+        {
+          "track_number": 2,
+          "title": "Ndilapha (feat. Thalie MaMbooica)",
+          "duration_seconds": 219,
+          "duration": "3:39",
+          "isrc": "ZB62R2200043",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956261"
+        },
+        {
+          "track_number": 3,
+          "title": "The Voice",
+          "duration_seconds": 161,
+          "duration": "2:41",
+          "isrc": "ZB62R2200044",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956271"
+        },
+        {
+          "track_number": 4,
+          "title": "Never Fall (feat. UManamathela)",
+          "duration_seconds": 203,
+          "duration": "3:23",
+          "isrc": "ZB62R2200041",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956281"
+        },
+        {
+          "track_number": 5,
+          "title": "Utshintsho",
+          "duration_seconds": 226,
+          "duration": "3:46",
+          "isrc": "ZB62R2200005",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956291"
+        },
+        {
+          "track_number": 6,
+          "title": "Ncasa (feat. SKIIPS)",
+          "duration_seconds": 200,
+          "duration": "3:20",
+          "isrc": "ZB62R2200074",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956301"
+        },
+        {
+          "track_number": 7,
+          "title": "Quick Send (feat. Sims & Just G)",
+          "duration_seconds": 236,
+          "duration": "3:56",
+          "isrc": "ZB62R2200046",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956311"
+        },
+        {
+          "track_number": 8,
+          "title": "Blame On Me (feat. SKIIPS)",
+          "duration_seconds": 181,
+          "duration": "3:01",
+          "isrc": "ZB62R2200047",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956321"
+        },
+        {
+          "track_number": 9,
+          "title": "Patience (feat. Jayhood, Les-Ego & Meloproducedit)",
+          "duration_seconds": 151,
+          "duration": "2:31",
+          "isrc": "ZB62R2200048",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956331"
+        },
+        {
+          "track_number": 10,
+          "title": "No Hook (feat. Siya Seya)",
+          "duration_seconds": 215,
+          "duration": "3:35",
+          "isrc": "ZB62R2200049",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956341"
+        },
+        {
+          "track_number": 11,
+          "title": "Emagqabini",
+          "duration_seconds": 210,
+          "duration": "3:30",
+          "isrc": "ZB62R2200006",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956351"
+        },
+        {
+          "track_number": 12,
+          "title": "Emakhaya",
+          "duration_seconds": 151,
+          "duration": "2:31",
+          "isrc": "ZB62R2200050",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956361"
+        },
+        {
+          "track_number": 13,
+          "title": "Thando Lwakho (feat. FleeQy, Blue K & Sims)",
+          "duration_seconds": 326,
+          "duration": "5:26",
+          "isrc": "ZB62R2200069",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956371"
+        },
+        {
+          "track_number": 14,
+          "title": "Ityatyambo (feat. Veena)",
+          "duration_seconds": 254,
+          "duration": "4:14",
+          "isrc": "ZB62R2200070",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956381"
+        },
+        {
+          "track_number": 15,
+          "title": "Utshintsho (feat. Snymaan) (Amaphinda)",
+          "duration_seconds": 224,
+          "duration": "3:44",
+          "isrc": "ZB62R2200071",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956391"
+        },
+        {
+          "track_number": 16,
+          "title": "Ilizwi (feat. August Child)",
+          "duration_seconds": 278,
+          "duration": "4:38",
+          "isrc": "ZB62R2200072",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956401"
+        },
+        {
+          "track_number": 17,
+          "title": "Andithanga Nqa (feat. Blue K)",
+          "duration_seconds": 157,
+          "duration": "2:37",
+          "isrc": "ZB62R2200073",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/3999956411"
+        }
+      ],
+      "notes": "Deluxe of the Utshintsho album (original released Oct 2022 via Mazik Firm)."
+    },
+    {
+      "title": "IQhawe (Deluxe)",
+      "type": "album",
+      "release_date": "2022-12-02",
+      "explicit": true,
+      "total_tracks": 14,
+      "total_duration_seconds": 3167,
+      "deezer_album_id": 258066832,
+      "deezer_url": "https://www.deezer.com/album/258066832",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/a6221200b042c2bffd179ed2ab876381/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/a6221200b042c2bffd179ed2ab876381/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/a6221200b042c2bffd179ed2ab876381/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/a6221200b042c2bffd179ed2ab876381/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "Ithesho",
+          "duration_seconds": 211,
+          "duration": "3:31",
+          "isrc": "ZAZ6O2100009",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090562"
+        },
+        {
+          "track_number": 2,
+          "title": "Mninawa",
+          "duration_seconds": 240,
+          "duration": "4:00",
+          "isrc": "ZAZ6O2100006",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090572"
+        },
+        {
+          "track_number": 3,
+          "title": "Mpumelelo",
+          "duration_seconds": 197,
+          "duration": "3:17",
+          "isrc": "ZAZ6O2100017",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090582"
+        },
+        {
+          "track_number": 4,
+          "title": "Ubomi (feat. Lurah)",
+          "duration_seconds": 220,
+          "duration": "3:40",
+          "isrc": "ZAZ6O2100016",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090592"
+        },
+        {
+          "track_number": 5,
+          "title": "Isbane (feat. Veena)",
+          "duration_seconds": 228,
+          "duration": "3:48",
+          "isrc": "ZAZ6O2100010",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090602"
+        },
+        {
+          "track_number": 6,
+          "title": "Trap Star",
+          "duration_seconds": 158,
+          "duration": "2:38",
+          "isrc": "ZAZ6O2100018",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090612"
+        },
+        {
+          "track_number": 7,
+          "title": "IQhawe (feat. Leezy Lindokuhle)",
+          "duration_seconds": 284,
+          "duration": "4:44",
+          "isrc": "ZAZ6O2100019",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090622"
+        },
+        {
+          "track_number": 8,
+          "title": "Mhluzi",
+          "duration_seconds": 267,
+          "duration": "4:27",
+          "isrc": "ZAZ6O1900005",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090632"
+        },
+        {
+          "track_number": 9,
+          "title": "Mhluzi (Amaphinda) (feat. Soul T iDyan & Bravo Le Roux) (Remix)",
+          "duration_seconds": 308,
+          "duration": "5:08",
+          "isrc": "ZAZ6O1900023",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090642"
+        },
+        {
+          "track_number": 10,
+          "title": "Ubizo",
+          "duration_seconds": 203,
+          "duration": "3:23",
+          "isrc": "ZAZ6O1900001",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090652"
+        },
+        {
+          "track_number": 11,
+          "title": "I need a bag (feat. Bangerman)",
+          "duration_seconds": 188,
+          "duration": "3:08",
+          "isrc": "ZAZ6O2100020",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/1491090662"
+        },
+        {
+          "track_number": 12,
+          "title": "Ikitari",
+          "duration_seconds": 200,
+          "duration": "3:20",
+          "isrc": "ZAZ6O2100001",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090672"
+        },
+        {
+          "track_number": 13,
+          "title": "Mama (feat. Emtee)",
+          "duration_seconds": 261,
+          "duration": "4:21",
+          "isrc": "QZMEQ2118231",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090682"
+        },
+        {
+          "track_number": 14,
+          "title": "Inkwenkwezi",
+          "duration_seconds": 202,
+          "duration": "3:22",
+          "isrc": "ZAZ6O2100022",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/1491090692"
+        }
+      ],
+      "notes": "His breakthrough album — includes Mama (feat. Emtee), which passed 1M Spotify streams, plus Mhluzi and Ubizo. 64 fans on Deezer (his most-followed album)."
+    },
+    {
+      "title": "Indima",
+      "type": "ep",
+      "release_date": "2023-07-14",
+      "explicit": false,
+      "total_tracks": 6,
+      "total_duration_seconds": 950,
+      "deezer_album_id": 586709882,
+      "deezer_url": "https://www.deezer.com/album/586709882",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/a41de430b86ddaf243d28c31942b2b97/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/a41de430b86ddaf243d28c31942b2b97/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/a41de430b86ddaf243d28c31942b2b97/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/a41de430b86ddaf243d28c31942b2b97/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "Undisindisile",
+          "duration_seconds": 157,
+          "duration": "2:37",
+          "isrc": "ZB62R2300020",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2801161242"
+        },
+        {
+          "track_number": 2,
+          "title": "Andimi (Andiwi)",
+          "duration_seconds": 171,
+          "duration": "2:51",
+          "isrc": "ZB62R2300021",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2801161252"
+        },
+        {
+          "track_number": 3,
+          "title": "Ndinetyala",
+          "duration_seconds": 121,
+          "duration": "2:01",
+          "isrc": "ZB62R2300022",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2801161262"
+        },
+        {
+          "track_number": 4,
+          "title": "Mfutho",
+          "duration_seconds": 216,
+          "duration": "3:36",
+          "isrc": "ZB62R2300023",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2801161272"
+        },
+        {
+          "track_number": 5,
+          "title": "MaHigh Interlude",
+          "duration_seconds": 138,
+          "duration": "2:18",
+          "isrc": "ZB62R2300024",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2801161282"
+        },
+        {
+          "track_number": 6,
+          "title": "Maboneng Freestyle",
+          "duration_seconds": 147,
+          "duration": "2:27",
+          "isrc": "ZB62R2300025",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2801161292"
+        }
+      ]
+    },
+    {
+      "title": "Izithunywa",
+      "type": "ep",
+      "release_date": "2023-07-07",
+      "explicit": true,
+      "total_tracks": 6,
+      "total_duration_seconds": 1104,
+      "deezer_album_id": 450526535,
+      "deezer_url": "https://www.deezer.com/album/450526535",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/635f0f2588604bbacc33b1a3b0018057/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/635f0f2588604bbacc33b1a3b0018057/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/635f0f2588604bbacc33b1a3b0018057/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/635f0f2588604bbacc33b1a3b0018057/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "Izithunywa (Original Mix)",
+          "duration_seconds": 136,
+          "duration": "2:16",
+          "isrc": "DEY472374827",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2318589165"
+        },
+        {
+          "track_number": 2,
+          "title": "iNumber (Original Mix)",
+          "duration_seconds": 193,
+          "duration": "3:13",
+          "isrc": "DEY472374828",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2318589175"
+        },
+        {
+          "track_number": 3,
+          "title": "iVili Liyajika (Original Mix)",
+          "duration_seconds": 179,
+          "duration": "2:59",
+          "isrc": "DEY472374829",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2318589185"
+        },
+        {
+          "track_number": 4,
+          "title": "Rest In Power (Original Mix)",
+          "duration_seconds": 196,
+          "duration": "3:16",
+          "isrc": "DEY472374830",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2318589195"
+        },
+        {
+          "track_number": 5,
+          "title": "Iphupho (Original Mix)",
+          "duration_seconds": 201,
+          "duration": "3:21",
+          "isrc": "DEY472374831",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2318589205"
+        },
+        {
+          "track_number": 6,
+          "title": "Wena Wedwa (Original Mix)",
+          "duration_seconds": 199,
+          "duration": "3:19",
+          "isrc": "DEY472374832",
+          "explicit": true,
+          "deezer_track_url": "https://www.deezer.com/track/2318589215"
+        }
+      ]
+    },
+    {
+      "title": "Bhudda Prince Enkosi",
+      "type": "ep",
+      "release_date": "2023-06-30",
+      "explicit": false,
+      "total_tracks": 6,
+      "total_duration_seconds": 1264,
+      "deezer_album_id": 584870462,
+      "deezer_url": "https://www.deezer.com/album/584870462",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/c5586a287e19a01d2de569c45b46ae0e/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/c5586a287e19a01d2de569c45b46ae0e/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/c5586a287e19a01d2de569c45b46ae0e/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/c5586a287e19a01d2de569c45b46ae0e/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "Bhudda Prince Enkosi",
+          "duration_seconds": 185,
+          "duration": "3:05",
+          "isrc": "ZB62R2300013",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2794344122"
+        },
+        {
+          "track_number": 2,
+          "title": "Inzululwazi",
+          "duration_seconds": 193,
+          "duration": "3:13",
+          "isrc": "ZB62R2300015",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2794344132"
+        },
+        {
+          "track_number": 3,
+          "title": "All My Life",
+          "duration_seconds": 270,
+          "duration": "4:30",
+          "isrc": "ZB62R2300016",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2794344142"
+        },
+        {
+          "track_number": 4,
+          "title": "Intshaba",
+          "duration_seconds": 228,
+          "duration": "3:48",
+          "isrc": "ZB62R2300017",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2794344152"
+        },
+        {
+          "track_number": 5,
+          "title": "Ndiyabadlula",
+          "duration_seconds": 184,
+          "duration": "3:04",
+          "isrc": "ZB62R2300018",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2794344162"
+        },
+        {
+          "track_number": 6,
+          "title": "Bravo Le Roux Diss",
+          "duration_seconds": 204,
+          "duration": "3:24",
+          "isrc": "ZB62R2300019",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2794344172"
+        }
+      ]
+    },
+    {
+      "title": "Long Live Mlusta",
+      "type": "ep",
+      "release_date": "2023-02-14",
+      "explicit": false,
+      "total_tracks": 6,
+      "total_duration_seconds": 1100,
+      "deezer_album_id": 407232527,
+      "deezer_url": "https://www.deezer.com/album/407232527",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/dffee2c35926a8512191ef3a761ee8bc/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/dffee2c35926a8512191ef3a761ee8bc/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/dffee2c35926a8512191ef3a761ee8bc/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/dffee2c35926a8512191ef3a761ee8bc/1000x1000-000000-80-0-0.jpg"
+      },
+      "tracks": [
+        {
+          "track_number": 1,
+          "title": "Okokugqibela (feat. Blue K)",
+          "duration_seconds": 174,
+          "duration": "2:54",
+          "isrc": "ZAZ6O2300001",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2148369977"
+        },
+        {
+          "track_number": 2,
+          "title": "Ndisothukile",
+          "duration_seconds": 211,
+          "duration": "3:31",
+          "isrc": "ZAZ6O2300002",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2148369987"
+        },
+        {
+          "track_number": 3,
+          "title": "Isahluko se Four",
+          "duration_seconds": 175,
+          "duration": "2:55",
+          "isrc": "ZAZ6O2300003",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2148369997"
+        },
+        {
+          "track_number": 4,
+          "title": "iGazi Lam",
+          "duration_seconds": 166,
+          "duration": "2:46",
+          "isrc": "ZAZ6O2300004",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2148370007"
+        },
+        {
+          "track_number": 5,
+          "title": "Mayisuke Mayisuka (feat. Blue K)",
+          "duration_seconds": 182,
+          "duration": "3:02",
+          "isrc": "ZAZ6O2300005",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2148370017"
+        },
+        {
+          "track_number": 6,
+          "title": "Zifihle (feat. June Vth)",
+          "duration_seconds": 192,
+          "duration": "3:12",
+          "isrc": "ZAZ6O2300006",
+          "explicit": false,
+          "deezer_track_url": "https://www.deezer.com/track/2148370027"
+        }
+      ]
+    }
+  ],
+  "singles": [
+    {
+      "title": "Phethwe Sithi (Remix)",
+      "type": "single",
+      "release_date": "2026-06-19",
+      "explicit": false,
+      "deezer_album_id": 1009538901,
+      "deezer_url": "https://www.deezer.com/album/1009538901",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/842b5ef62c1a7c3e0f993bcae388ffdc/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/842b5ef62c1a7c3e0f993bcae388ffdc/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/842b5ef62c1a7c3e0f993bcae388ffdc/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/842b5ef62c1a7c3e0f993bcae388ffdc/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Khumbul'ekhaya",
+      "type": "single",
+      "release_date": "2026-05-08",
+      "explicit": false,
+      "deezer_album_id": 962821481,
+      "deezer_url": "https://www.deezer.com/album/962821481",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/0d25baa682fb411c1be68f51cfa247d9/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/0d25baa682fb411c1be68f51cfa247d9/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/0d25baa682fb411c1be68f51cfa247d9/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/0d25baa682fb411c1be68f51cfa247d9/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "TSHWA!",
+      "type": "single",
+      "release_date": "2026-04-24",
+      "explicit": false,
+      "deezer_album_id": 945593881,
+      "deezer_url": "https://www.deezer.com/album/945593881",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/4ff45362c0028ba6461b5a3b2011ee73/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/4ff45362c0028ba6461b5a3b2011ee73/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/4ff45362c0028ba6461b5a3b2011ee73/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/4ff45362c0028ba6461b5a3b2011ee73/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Standing up Tall",
+      "type": "single",
+      "release_date": "2026-04-10",
+      "explicit": true,
+      "deezer_album_id": 953751341,
+      "deezer_url": "https://www.deezer.com/album/953751341",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/e3937a3d242b452fd6e93fe596ff716b/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/e3937a3d242b452fd6e93fe596ff716b/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/e3937a3d242b452fd6e93fe596ff716b/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/e3937a3d242b452fd6e93fe596ff716b/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "KING",
+      "type": "single",
+      "release_date": "2025-12-25",
+      "explicit": true,
+      "deezer_album_id": 883394032,
+      "deezer_url": "https://www.deezer.com/album/883394032",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/977cbde3233dbaea179cf4a30852f240/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/977cbde3233dbaea179cf4a30852f240/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/977cbde3233dbaea179cf4a30852f240/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/977cbde3233dbaea179cf4a30852f240/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Phethwe Sithi",
+      "type": "single",
+      "release_date": "2025-10-24",
+      "explicit": true,
+      "deezer_album_id": 837076222,
+      "deezer_url": "https://www.deezer.com/album/837076222",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/697aa28c0ef904812b1ae04e85459223/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/697aa28c0ef904812b1ae04e85459223/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/697aa28c0ef904812b1ae04e85459223/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/697aa28c0ef904812b1ae04e85459223/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "Also appears on Die Hard"
+    },
+    {
+      "title": "Nangomso",
+      "type": "single",
+      "release_date": "2025-09-05",
+      "explicit": true,
+      "deezer_album_id": 810954381,
+      "deezer_url": "https://www.deezer.com/album/810954381",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/cdfea4911e4f089e8d8549fbbe97f0c2/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/cdfea4911e4f089e8d8549fbbe97f0c2/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/cdfea4911e4f089e8d8549fbbe97f0c2/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/cdfea4911e4f089e8d8549fbbe97f0c2/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "feat. 043Ghxst & QuoteT; also on Die Hard; music video Dec 2025"
+    },
+    {
+      "title": "Ndonga Ziyaduma",
+      "type": "single",
+      "release_date": "2025-08-27",
+      "explicit": false,
+      "deezer_album_id": 799649111,
+      "deezer_url": "https://www.deezer.com/album/799649111",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/ed11685979e4c623c12d7ee160c18414/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/ed11685979e4c623c12d7ee160c18414/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/ed11685979e4c623c12d7ee160c18414/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/ed11685979e4c623c12d7ee160c18414/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Asilali",
+      "type": "single",
+      "release_date": "2025-07-18",
+      "explicit": true,
+      "deezer_album_id": 763908721,
+      "deezer_url": "https://www.deezer.com/album/763908721",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/3c7f2aab8affd52fc063cc84800c2d34/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/3c7f2aab8affd52fc063cc84800c2d34/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/3c7f2aab8affd52fc063cc84800c2d34/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/3c7f2aab8affd52fc063cc84800c2d34/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Amandla",
+      "type": "single",
+      "release_date": "2025-05-31",
+      "explicit": false,
+      "deezer_album_id": 759499871,
+      "deezer_url": "https://www.deezer.com/album/759499871",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/26209f0455fa5309635519e8e343df9e/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/26209f0455fa5309635519e8e343df9e/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/26209f0455fa5309635519e8e343df9e/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/26209f0455fa5309635519e8e343df9e/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Tyhini P (Remix)",
+      "type": "single",
+      "release_date": "2025-03-28",
+      "explicit": true,
+      "deezer_album_id": 712115431,
+      "deezer_url": "https://www.deezer.com/album/712115431",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/5f1887beaef132abd3deedf9df300446/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/5f1887beaef132abd3deedf9df300446/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/5f1887beaef132abd3deedf9df300446/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/5f1887beaef132abd3deedf9df300446/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "BAD LIKE ME",
+      "type": "single",
+      "release_date": "2025-02-14",
+      "explicit": true,
+      "deezer_album_id": 710959611,
+      "deezer_url": "https://www.deezer.com/album/710959611",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/22d03dca6df1b54e936c2e5198d0e447/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/22d03dca6df1b54e936c2e5198d0e447/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/22d03dca6df1b54e936c2e5198d0e447/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/22d03dca6df1b54e936c2e5198d0e447/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "With SKIIPS; also on GOKU & VEGETA"
+    },
+    {
+      "title": "SUPER SAIYAN",
+      "type": "single",
+      "release_date": "2025-02-07",
+      "explicit": true,
+      "deezer_album_id": 706877181,
+      "deezer_url": "https://www.deezer.com/album/706877181",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/19b595b1ddfc0fd3f78c691d8cb1ce97/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/19b595b1ddfc0fd3f78c691d8cb1ce97/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/19b595b1ddfc0fd3f78c691d8cb1ce97/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/19b595b1ddfc0fd3f78c691d8cb1ce97/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "With SKIIPS; lead single from GOKU & VEGETA"
+    },
+    {
+      "title": "Imali",
+      "type": "single",
+      "release_date": "2024-12-06",
+      "explicit": false,
+      "deezer_album_id": 673446981,
+      "deezer_url": "https://www.deezer.com/album/673446981",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/ed22e035bd1b9df03a665d6d04559c49/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/ed22e035bd1b9df03a665d6d04559c49/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/ed22e035bd1b9df03a665d6d04559c49/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/ed22e035bd1b9df03a665d6d04559c49/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Honest",
+      "type": "single",
+      "release_date": "2024-11-08",
+      "explicit": true,
+      "deezer_album_id": 660464991,
+      "deezer_url": "https://www.deezer.com/album/660464991",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/89b17dc659d98f6f83ed208cfaff78e8/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/89b17dc659d98f6f83ed208cfaff78e8/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/89b17dc659d98f6f83ed208cfaff78e8/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/89b17dc659d98f6f83ed208cfaff78e8/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "With SKIIPS; also on GOKU & VEGETA Extended"
+    },
+    {
+      "title": "Summer Yelali",
+      "type": "single",
+      "release_date": "2024-10-11",
+      "explicit": false,
+      "deezer_album_id": 651452671,
+      "deezer_url": "https://www.deezer.com/album/651452671",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/024bf65ba1112cc52844966e3d929eb2/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/024bf65ba1112cc52844966e3d929eb2/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/024bf65ba1112cc52844966e3d929eb2/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/024bf65ba1112cc52844966e3d929eb2/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Xesha Lam (Remix)",
+      "type": "single",
+      "release_date": "2024-09-20",
+      "explicit": true,
+      "deezer_album_id": 638531241,
+      "deezer_url": "https://www.deezer.com/album/638531241",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/38570d4a6aba8ebcf64d0557da583bdd/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/38570d4a6aba8ebcf64d0557da583bdd/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/38570d4a6aba8ebcf64d0557da583bdd/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/38570d4a6aba8ebcf64d0557da583bdd/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Tyhini P",
+      "type": "single",
+      "release_date": "2024-09-13",
+      "explicit": false,
+      "deezer_album_id": 632949541,
+      "deezer_url": "https://www.deezer.com/album/632949541",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/8f25a7d218c435312872772d1e56d897/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/8f25a7d218c435312872772d1e56d897/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/8f25a7d218c435312872772d1e56d897/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/8f25a7d218c435312872772d1e56d897/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Wine Confessions",
+      "type": "single",
+      "release_date": "2024-07-05",
+      "explicit": true,
+      "deezer_album_id": 600240942,
+      "deezer_url": "https://www.deezer.com/album/600240942",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/ef756a1578128b9a1f2c8ef537df1d07/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/ef756a1578128b9a1f2c8ef537df1d07/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/ef756a1578128b9a1f2c8ef537df1d07/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/ef756a1578128b9a1f2c8ef537df1d07/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "East Side (Remix)",
+      "type": "single",
+      "release_date": "2024-06-18",
+      "explicit": true,
+      "deezer_album_id": 603335352,
+      "deezer_url": "https://www.deezer.com/album/603335352",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/adb6a3d2c17d2401bbdccd559fc4e3dc/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/adb6a3d2c17d2401bbdccd559fc4e3dc/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/adb6a3d2c17d2401bbdccd559fc4e3dc/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/adb6a3d2c17d2401bbdccd559fc4e3dc/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Imbilini yam",
+      "type": "single",
+      "release_date": "2024-01-18",
+      "explicit": true,
+      "deezer_album_id": 536437742,
+      "deezer_url": "https://www.deezer.com/album/536437742",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/117ae2b2a9d5f62bcd84b49d3c6a4a2b/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/117ae2b2a9d5f62bcd84b49d3c6a4a2b/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/117ae2b2a9d5f62bcd84b49d3c6a4a2b/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/117ae2b2a9d5f62bcd84b49d3c6a4a2b/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Dankie Syabonga",
+      "type": "single",
+      "release_date": "2023-08-11",
+      "explicit": false,
+      "deezer_album_id": 476084835,
+      "deezer_url": "https://www.deezer.com/album/476084835",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/877c30e8f73765e1e9d84c3ea0ebfec6/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/877c30e8f73765e1e9d84c3ea0ebfec6/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/877c30e8f73765e1e9d84c3ea0ebfec6/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/877c30e8f73765e1e9d84c3ea0ebfec6/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Intomb Enhle",
+      "type": "single",
+      "release_date": "2023-06-26",
+      "explicit": false,
+      "deezer_album_id": 450436455,
+      "deezer_url": "https://www.deezer.com/album/450436455",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/c0af272710678b30858ffa1a51d8eda7/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/c0af272710678b30858ffa1a51d8eda7/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/c0af272710678b30858ffa1a51d8eda7/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/c0af272710678b30858ffa1a51d8eda7/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "iVili Liyajika",
+      "type": "single",
+      "release_date": "2023-06-16",
+      "explicit": true,
+      "deezer_album_id": 451404585,
+      "deezer_url": "https://www.deezer.com/album/451404585",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/635f0f2588604bbacc33b1a3b0018057/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/635f0f2588604bbacc33b1a3b0018057/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/635f0f2588604bbacc33b1a3b0018057/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/635f0f2588604bbacc33b1a3b0018057/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Come up (unmasterd)",
+      "type": "single",
+      "release_date": "2023-05-23",
+      "explicit": true,
+      "deezer_album_id": 445124845,
+      "deezer_url": "https://www.deezer.com/album/445124845",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/6125a2b9bd9522d1a22b5f7128148328/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/6125a2b9bd9522d1a22b5f7128148328/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/6125a2b9bd9522d1a22b5f7128148328/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/6125a2b9bd9522d1a22b5f7128148328/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "feat. Dee Koala"
+    },
+    {
+      "title": "IQhawe",
+      "type": "single",
+      "release_date": "2023-05-17",
+      "explicit": true,
+      "deezer_album_id": 244813362,
+      "deezer_url": "https://www.deezer.com/album/244813362",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/d272657981349465d5f649c8caab75e1/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/d272657981349465d5f649c8caab75e1/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/d272657981349465d5f649c8caab75e1/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/d272657981349465d5f649c8caab75e1/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "feat. Leezy Lindokuhle"
+    },
+    {
+      "title": "Ngikhulile",
+      "type": "single",
+      "release_date": "2023-05-17",
+      "explicit": false,
+      "deezer_album_id": 126007392,
+      "deezer_url": "https://www.deezer.com/album/126007392",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/7cb63bc4467cb57b8953fcd1e4c9833b/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/7cb63bc4467cb57b8953fcd1e4c9833b/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/7cb63bc4467cb57b8953fcd1e4c9833b/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/7cb63bc4467cb57b8953fcd1e4c9833b/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "feat. AugustChild"
+    },
+    {
+      "title": "Can't Wait",
+      "type": "single",
+      "release_date": "2023-03-24",
+      "explicit": false,
+      "deezer_album_id": 411815897,
+      "deezer_url": "https://www.deezer.com/album/411815897",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/f11bba5b5e4fbec9fc2404a8b566ad07/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/f11bba5b5e4fbec9fc2404a8b566ad07/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/f11bba5b5e4fbec9fc2404a8b566ad07/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/f11bba5b5e4fbec9fc2404a8b566ad07/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Work Hard",
+      "type": "single",
+      "release_date": "2023-03-10",
+      "explicit": true,
+      "deezer_album_id": 408098287,
+      "deezer_url": "https://www.deezer.com/album/408098287",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/c588ceb81423ba4d15cf8bb61ea67ee3/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/c588ceb81423ba4d15cf8bb61ea67ee3/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/c588ceb81423ba4d15cf8bb61ea67ee3/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/c588ceb81423ba4d15cf8bb61ea67ee3/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Usizi",
+      "type": "single",
+      "release_date": "2023-02-03",
+      "explicit": true,
+      "deezer_album_id": 400180707,
+      "deezer_url": "https://www.deezer.com/album/400180707",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/ccf78bd4649db5913df1d8769bbfc037/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/ccf78bd4649db5913df1d8769bbfc037/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/ccf78bd4649db5913df1d8769bbfc037/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/ccf78bd4649db5913df1d8769bbfc037/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Ndiyazile",
+      "type": "single",
+      "release_date": "2022-11-18",
+      "explicit": false,
+      "deezer_album_id": 702609701,
+      "deezer_url": "https://www.deezer.com/album/702609701",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/af4d23f0ca0c2fbaafab58fe88526aad/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/af4d23f0ca0c2fbaafab58fe88526aad/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/af4d23f0ca0c2fbaafab58fe88526aad/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/af4d23f0ca0c2fbaafab58fe88526aad/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Dat Way (Remix)",
+      "type": "single",
+      "release_date": "2022-10-07",
+      "explicit": false,
+      "deezer_album_id": 261420642,
+      "deezer_url": "https://www.deezer.com/album/261420642",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/f05cb1af79f9d3ddccca14bd8edebaef/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/f05cb1af79f9d3ddccca14bd8edebaef/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/f05cb1af79f9d3ddccca14bd8edebaef/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/f05cb1af79f9d3ddccca14bd8edebaef/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "feat. ProXnakedmynd"
+    },
+    {
+      "title": "Jordan",
+      "type": "single",
+      "release_date": "2022-06-03",
+      "explicit": true,
+      "deezer_album_id": 593652102,
+      "deezer_url": "https://www.deezer.com/album/593652102",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/98ab9bac5e089b5198dfaa8e91bdbadc/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/98ab9bac5e089b5198dfaa8e91bdbadc/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/98ab9bac5e089b5198dfaa8e91bdbadc/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/98ab9bac5e089b5198dfaa8e91bdbadc/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Mhluzi (Amaphinda) [Remix]",
+      "type": "single",
+      "release_date": "2022-12-02",
+      "explicit": false,
+      "deezer_album_id": 191638272,
+      "deezer_url": "https://www.deezer.com/album/191638272",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/5f55884e4d459aaa1e02e91ef22793b9/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/5f55884e4d459aaa1e02e91ef22793b9/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/5f55884e4d459aaa1e02e91ef22793b9/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/5f55884e4d459aaa1e02e91ef22793b9/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "feat. Bravo Le Roux & Soul T iDyan"
+    },
+    {
+      "title": "Intaka",
+      "type": "single",
+      "release_date": "2021-10-22",
+      "explicit": false,
+      "deezer_album_id": 266812762,
+      "deezer_url": "https://www.deezer.com/album/266812762",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/db75fbd5984f01d1874e6fc4f7c7ba1e/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/db75fbd5984f01d1874e6fc4f7c7ba1e/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/db75fbd5984f01d1874e6fc4f7c7ba1e/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/db75fbd5984f01d1874e6fc4f7c7ba1e/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "feat. Snymaan"
+    },
+    {
+      "title": "I Need a bag",
+      "type": "single",
+      "release_date": "2021-07-17",
+      "explicit": true,
+      "deezer_album_id": 244827722,
+      "deezer_url": "https://www.deezer.com/album/244827722",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/5daf24556ee9204197bf7184924427c1/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/5daf24556ee9204197bf7184924427c1/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/5daf24556ee9204197bf7184924427c1/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/5daf24556ee9204197bf7184924427c1/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "feat. Bangerman"
+    },
+    {
+      "title": "Ndiyabulela",
+      "type": "single",
+      "release_date": "2020-10-30",
+      "explicit": false,
+      "deezer_album_id": 180389442,
+      "deezer_url": "https://www.deezer.com/album/180389442",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/816dfbc616e86da4b1bff96c99b5b0dd/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/816dfbc616e86da4b1bff96c99b5b0dd/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/816dfbc616e86da4b1bff96c99b5b0dd/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/816dfbc616e86da4b1bff96c99b5b0dd/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "feat. Emtee — one of his most popular songs (74 Deezer fans)"
+    },
+    {
+      "title": "Freestyle",
+      "type": "single",
+      "release_date": "2020-08-14",
+      "explicit": false,
+      "deezer_album_id": 166815002,
+      "deezer_url": "https://www.deezer.com/album/166815002",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/b37ef0872c19d3c64e3765c8492a2e95/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/b37ef0872c19d3c64e3765c8492a2e95/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/b37ef0872c19d3c64e3765c8492a2e95/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/b37ef0872c19d3c64e3765c8492a2e95/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Mhluzi",
+      "type": "single",
+      "release_date": "2020-03-27",
+      "explicit": false,
+      "deezer_album_id": 137786682,
+      "deezer_url": "https://www.deezer.com/album/137786682",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/426ea8414a23f839452a9b1e701509c5/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/426ea8414a23f839452a9b1e701509c5/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/426ea8414a23f839452a9b1e701509c5/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/426ea8414a23f839452a9b1e701509c5/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "His most-followed single on Deezer (81 fans)"
+    },
+    {
+      "title": "Dat Way",
+      "type": "single",
+      "release_date": "2020-03-27",
+      "explicit": false,
+      "deezer_album_id": 137834482,
+      "deezer_url": "https://www.deezer.com/album/137834482",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/3a16cc3231cbb7cd529fadb7dd711d4a/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/3a16cc3231cbb7cd529fadb7dd711d4a/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/3a16cc3231cbb7cd529fadb7dd711d4a/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/3a16cc3231cbb7cd529fadb7dd711d4a/1000x1000-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "title": "Ubizo",
+      "type": "single",
+      "release_date": "2019-06-20",
+      "explicit": false,
+      "deezer_album_id": 100969112,
+      "deezer_url": "https://www.deezer.com/album/100969112",
+      "thumbnails": {
+        "small_56": "https://cdn-images.dzcdn.net/images/cover/a8176983203f416f68ae386cd7368916/56x56-000000-80-0-0.jpg",
+        "medium_250": "https://cdn-images.dzcdn.net/images/cover/a8176983203f416f68ae386cd7368916/250x250-000000-80-0-0.jpg",
+        "big_500": "https://cdn-images.dzcdn.net/images/cover/a8176983203f416f68ae386cd7368916/500x500-000000-80-0-0.jpg",
+        "xl_1000": "https://cdn-images.dzcdn.net/images/cover/a8176983203f416f68ae386cd7368916/1000x1000-000000-80-0-0.jpg"
+      },
+      "notes": "Debut distributed single"
+    }
+  ],
+  "youtube_music_videos": {
+    "note": "YouTube's channel pages are JavaScript-rendered and the RSS feed blocks automated access, so exact video IDs could not be extracted programmatically. Videos below are confirmed official releases from press coverage and music platforms; each has a direct YouTube search link that surfaces the video as the first result. Once a video ID is known, its thumbnail is always at https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg (or hqdefault.jpg).",
+    "videos": [
+      {
+        "title": "Nangomso (feat. 043Ghxst & QuoteT)",
+        "approx_release": "2025-12",
+        "description": "Second music video from the Die Hard album. Shot by Shaun L, styled by Glory Banele.",
+        "channel_url": "https://www.youtube.com/@FlashIkumkani/videos",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Flash+Ikumkani+Nangomso+official+music+video",
+        "thumbnail": "Available at https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg once the video ID is captured from the channel"
+      },
+      {
+        "title": "Mama (feat. Emtee)",
+        "approx_release": null,
+        "description": "Video for his 1M+ Spotify streams hit from IQhawe (Deluxe). Shot by Menace Edits, produced by Young2unn.",
+        "channel_url": "https://www.youtube.com/@FlashIkumkani/videos",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Flash+Ikumkani+Mama+Emtee+official+music+video",
+        "thumbnail": "Available at https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg once the video ID is captured from the channel"
+      },
+      {
+        "title": "Utshintsho",
+        "approx_release": null,
+        "description": "Official video for the Utshintsho title track.",
+        "channel_url": "https://www.youtube.com/@FlashIkumkani/videos",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Flash+Ikumkani+Utshintsho+official+music+video",
+        "thumbnail": "Available at https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg once the video ID is captured from the channel"
+      },
+      {
+        "title": "Ndilapha (feat. Thalie MaMbooica)",
+        "approx_release": null,
+        "description": "Official video from the Utshintsho album.",
+        "channel_url": "https://www.youtube.com/@FlashIkumkani/videos",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Flash+Ikumkani+Ndilapha+official+music+video",
+        "thumbnail": "Available at https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg once the video ID is captured from the channel"
+      },
+      {
+        "title": "Never Fall (feat. UManamathela)",
+        "approx_release": "2022-10",
+        "description": "Official music video premiere.",
+        "channel_url": "https://www.youtube.com/@FlashIkumkani/videos",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Flash+Ikumkani+Never+Fall+official+music+video",
+        "thumbnail": "Available at https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg once the video ID is captured from the channel"
+      },
+      {
+        "title": "24",
+        "approx_release": "2026-05",
+        "description": "Video-first 2026 release — appeared on YouTube as an official music video (not in the Deezer audio catalogue).",
+        "channel_url": "https://www.youtube.com/@FlashIkumkani/videos",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Flash+Ikumkani+24+official+music+video",
+        "thumbnail": "Available at https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg once the video ID is captured from the channel"
+      },
+      {
+        "title": "Ilanga (feat. MusiholiQ)",
+        "approx_release": "2026-05",
+        "description": "Video-first 2026 release on YouTube.",
+        "channel_url": "https://www.youtube.com/@FlashIkumkani/videos",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Flash+Ikumkani+Ilanga+MusiholiQ+official+music+video",
+        "thumbnail": "Available at https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg once the video ID is captured from the channel"
+      },
+      {
+        "title": "Proud Of Me (feat. Just Bheki & Lord Script)",
+        "approx_release": "2026-05",
+        "description": "Video-first 2026 release on YouTube.",
+        "channel_url": "https://www.youtube.com/@FlashIkumkani/videos",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Flash+Ikumkani+Proud+Of+Me+official+music+video",
+        "thumbnail": "Available at https://i.ytimg.com/vi/{VIDEO_ID}/maxresdefault.jpg once the video ID is captured from the channel"
+      }
+    ]
+  },
+  "_meta": {
+    "compiled": "2026-07-19",
+    "sources": [
+      "Deezer API (artist 65453552 — dates, ISRCs, durations, artwork)",
+      "YouTube channel about page (@FlashIkumkani)",
+      "SlikourOnLife press coverage",
+      "Audiomack",
+      "ZaMusic",
+      "Mposa"
+    ],
+    "notes": [
+      "Thumbnails are Deezer CDN images in 4 sizes (56/250/500/1000px square), hotlinkable.",
+      "GOKU & VEGETA and its Extended Version are joint projects with SKIIPS.",
+      "Standard GOKU & VEGETA (2025-02-28) tracklist is a subset of the Extended Version; Extended tracklist included in full.",
+      "Indima, Bhudda Prince Enkosi EPs are credited to label artist Mazik Firm on Deezer track level; Izithunywa tracks credited to Kraizie — all are Flash Ikumkani projects."
+    ]
+  }
+}
