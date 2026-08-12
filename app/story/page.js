@@ -8,17 +8,34 @@ import {
   contactEmail,
   milestones
 } from "../../lib/artistData";
+import { absoluteUrl, SITE_URL } from "../../lib/seo";
 
 export const metadata = {
-  title: "Story",
+  title: "Story — Biography of Flash Ikumkani (Hlumile Mangoloti)",
   description:
-    "The story of Flash Ikumkani: a South African rapper carrying Peelton, the Eastern Cape and isiXhosa into every record."
+    "Born in Peelton, Eastern Cape, Flash Ikumkani (Hlumile Mangoloti) became the first Xhosa rapper on the BET Hip Hop Awards International Cypher. Read his biography, milestones and career timeline.",
+  alternates: {
+    canonical: "/story"
+  }
 };
 
 export default function StoryPage() {
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Story", item: absoluteUrl("/story") }
+    ]
+  };
+
   return (
     <PlatformShell>
       <main>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+        />
         <PlatformHero
           eyebrow="Hlumile Mangoloti / Peelton / Eastern Cape"
           title="The bars know where home is."

@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useMemo, useState } from "react";
 
 function formatYear(date) {
@@ -39,12 +40,7 @@ export default function MusicPlatform({ releases }) {
       <div className="release-grid">
         {visibleReleases.map((release) => (
           <article className="release-card" key={`${release.title}-${release.release_date}`}>
-            <a
-              href={release.deezer_url}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={`Listen to ${release.title} on Deezer`}
-            >
+            <Link href={`/music/${release.slug}`} aria-label={`${release.title} — release details and tracklist`}>
               <div className="release-card-art">
                 <Image
                   src={release.thumbnails.xl_1000}
@@ -56,8 +52,16 @@ export default function MusicPlatform({ releases }) {
               <div className="release-card-copy">
                 <p>{release.type} · {formatYear(release.release_date)}</p>
                 <h3>{release.title}</h3>
-                <span>Listen on Deezer ↗</span>
+                <span>View release ↗</span>
               </div>
+            </Link>
+            <a
+              className="release-card-external"
+              href={release.deezer_url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Listen on Deezer ↗
             </a>
           </article>
         ))}

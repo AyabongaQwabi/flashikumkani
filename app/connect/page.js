@@ -5,17 +5,49 @@ import {
   contactEmail,
   officialLinks
 } from "../../lib/artistData";
+import { absoluteUrl, SITE_URL } from "../../lib/seo";
 
 export const metadata = {
-  title: "Contact",
+  title: "Contact — Bookings, Press & Collaborations",
   description:
-    "Contact Flash Ikumkani for bookings, press and music collaborations."
+    "Book Flash Ikumkani for live shows, press interviews or collaborations. Official contact and streaming channels for the isiXhosa hip hop artist from Peelton, Eastern Cape.",
+  alternates: {
+    canonical: "/connect"
+  }
 };
 
 export default function ConnectPage() {
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Contact", item: absoluteUrl("/connect") }
+    ]
+  };
+
+  const contactPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    name: "Contact Flash Ikumkani",
+    url: absoluteUrl("/connect"),
+    about: { "@id": absoluteUrl("/#person") },
+    mainEntity: {
+      "@type": "Person",
+      "@id": absoluteUrl("/#person"),
+      email: contactEmail
+    }
+  };
+
   return (
     <PlatformShell>
       <main>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([breadcrumbSchema, contactPageSchema])
+          }}
+        />
         <PlatformHero
           eyebrow="Bookings · Press · Collaborations"
           title="Make the right connection."

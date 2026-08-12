@@ -2,12 +2,16 @@ import Image from "next/image";
 import PlatformHero from "../../components/PlatformHero";
 import PlatformShell from "../../components/PlatformShell";
 import media from "../../docs/media.json";
-import { artistImages, officialLinks } from "../../lib/artistData";
+import { artist, artistImages, officialLinks } from "../../lib/artistData";
+import { absoluteUrl, SITE_URL } from "../../lib/seo";
 
 export const metadata = {
-  title: "Visuals",
+  title: "Visuals — Official Music Videos & Photography",
   description:
-    "Official Flash Ikumkani music videos and selected photography."
+    "Watch official Flash Ikumkani music videos, performance footage and behind-the-scenes photography from Peelton, Eastern Cape and beyond.",
+  alternates: {
+    canonical: "/media"
+  }
 };
 
 export default function MediaPage() {
@@ -16,9 +20,36 @@ export default function MediaPage() {
     (link) => link.label === "YouTube"
   )?.href;
 
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Visuals", item: absoluteUrl("/media") }
+    ]
+  };
+
+  const videoSchemas = videos.map((video) => ({
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: `${video.title} — ${artist.name} (Official Music Video)`,
+    description: video.description || `Official music video by ${artist.name}.`,
+    thumbnailUrl: absoluteUrl(artistImages.visual),
+    uploadDate: video.approx_release ? `${video.approx_release}-01` : undefined,
+    contentUrl: video.youtube_search_url || video.channel_url,
+    embedUrl: video.channel_url,
+    creator: { "@id": absoluteUrl("/#musicgroup") }
+  }));
+
   return (
     <PlatformShell>
       <main>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([breadcrumbSchema, ...videoSchemas])
+          }}
+        />
         <PlatformHero
           eyebrow="Official visuals"
           title="See the records in motion."

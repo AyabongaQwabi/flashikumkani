@@ -3,3 +3,6 @@
 node_modules
 .DS_Store
 /assets/
+
+# local env files (never commit secrets or machine-specific overrides)
+.env*.local

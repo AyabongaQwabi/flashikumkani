@@ -884,7 +884,22 @@ button:focus-visible {
 
 .release-card a {
   display: block;
-  height: 100%;
+}
+
+.release-card-external {
+  display: block;
+  padding: 0.65rem 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--gold);
+  font-family: var(--font-utility), monospace;
+  font-size: 0.57rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.release-card-external:hover {
+  text-decoration: underline;
 }
 
 .release-card-art {
