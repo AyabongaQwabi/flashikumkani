@@ -1,5 +1,7 @@
 import "./globals.css";
 import { Anton, Archivo, Space_Mono } from "next/font/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { Analytics } from "@vercel/analytics/next";
 import { artist, artistImages, contactEmail, officialLinks } from "../lib/artistData";
 import { SITE_URL, absoluteUrl } from "../lib/seo";
 
@@ -159,6 +161,8 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
         {children}
+        <Analytics />
+        <GoogleAnalytics gaId="G-27MR567F8F" />
       </body>
     </html>
   );
